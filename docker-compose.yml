@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  photo-wall:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./data:/data
+    environment:
+      - ADMIN_USER=admin
+      - ADMIN_PASS=123456
+      - SECRET_KEY=change_this_to_a_random_32_char_secret_in_production!
+    restart: unless-stopped

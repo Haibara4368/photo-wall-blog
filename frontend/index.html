@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>照片墙 · 管理后台</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📸 我的照片墙</h1>
+    <p>欢迎你，{{USERNAME}}！<a href="/logout">退出登录</a></p>
+    
+    <div class="album-controls">
+      <select id="albumSelect"></select>
+      <button id="newAlbumBtn">新建相册</button>
+    </div>
+
+    <div id="dropZone" class="drop-zone">
+      <p>📁 拖拽图片到这里，或</p>
+      <button id="uploadBtn">选择图片上传</button>
+      <input type="file" id="fileInput" accept="image/*" multiple />
+    </div>
+
+    <div id="previewContainer" class="preview-container"></div>
+  </header>
+
+  <div id="gallery" class="gallery"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
